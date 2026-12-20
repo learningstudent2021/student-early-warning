@@ -1,0 +1,99 @@
+{
+ "intercept": 3.441315,
+ "weights": {
+  "active_days": -0.05377,
+  "days_since_active": 0.029227,
+  "log_prestart": -0.060087,
+  "assess_missed": 1.554109,
+  "assess_score": -4.723759,
+  "prior_quals": -0.403615,
+  "prev_attempts": 0.167572,
+  "credits": 0.144051,
+  "module_BBB": 0.32144,
+  "module_CCC": 0.915279,
+  "module_DDD": 1.087851,
+  "module_EEE": 0.811332,
+  "module_FFF": 1.345632,
+  "module_GGG": 0.037759
+ },
+ "score_fill": 76.0,
+ "edu_levels": {
+  "No Formal quals": 0,
+  "Lower Than A Level": 1,
+  "A Level or Equivalent": 2,
+  "HE Qualification": 3,
+  "Post Graduate Qualification": 4
+ },
+ "mean": {
+  "active_days": 10.755318,
+  "days_since_active": 5.900785,
+  "log_prestart": 2.940147,
+  "assess_missed": 0.131232,
+  "assess_score": 0.742241,
+  "prior_quals": 1.735191,
+  "prev_attempts": 0.164939,
+  "credits": 1.275467,
+  "module_BBB": 0.253518,
+  "module_CCC": 0.081815,
+  "module_DDD": 0.208574,
+  "module_EEE": 0.083561,
+  "module_FFF": 0.258482,
+  "module_GGG": 0.093869
+ },
+ "modules": [
+  "AAA",
+  "BBB",
+  "CCC",
+  "DDD",
+  "EEE",
+  "FFF",
+  "GGG"
+ ],
+ "bands": [
+  [
+   0.0,
+   0.35,
+   "Low"
+  ],
+  [
+   0.35,
+   0.6,
+   "Medium"
+  ],
+  [
+   0.6,
+   1.01,
+   "High"
+  ]
+ ],
+ "rolling": {
+  "2013J": {
+   "students": 7687,
+   "auc": 0.762,
+   "flagged_share": 0.277,
+   "rule_precision": 0.627,
+   "model_precision_same_share": 0.729,
+   "rule_catch": 0.416,
+   "model_catch_same_share": 0.484
+  },
+  "2014B": {
+   "students": 6516,
+   "auc": 0.774,
+   "flagged_share": 0.291,
+   "rule_precision": 0.707,
+   "model_precision_same_share": 0.806,
+   "rule_catch": 0.424,
+   "model_catch_same_share": 0.484
+  },
+  "2014J": {
+   "students": 9219,
+   "auc": 0.721,
+   "flagged_share": 0.252,
+   "rule_precision": 0.635,
+   "model_precision_same_share": 0.669,
+   "rule_catch": 0.392,
+   "model_catch_same_share": 0.412
+  }
+ },
+ "test_auc": 0.721
+}

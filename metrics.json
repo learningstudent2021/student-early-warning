@@ -1,0 +1,237 @@
+{
+ "rows": {
+  "train": 18334,
+  "test": 9219
+ },
+ "at_risk_rate": {
+  "train": 0.458,
+  "test": 0.408
+ },
+ "models": {
+  "Rule of thumb": {
+   "flagged_share": 0.252,
+   "precision": 0.635,
+   "catch_rate": 0.392
+  },
+  "Logistic regression": {
+   "auc": 0.721,
+   "pr_auc": 0.599,
+   "top20_catch_rate": 0.324,
+   "top20_precision": 0.661
+  },
+  "Random forest": {
+   "auc": 0.746,
+   "pr_auc": 0.688,
+   "top20_catch_rate": 0.362,
+   "top20_precision": 0.739
+  },
+  "Gradient boosting": {
+   "auc": 0.721,
+   "pr_auc": 0.585,
+   "top20_catch_rate": 0.326,
+   "top20_precision": 0.665
+  }
+ },
+ "chosen": "Logistic regression",
+ "bands": {
+  "Low": {
+   "students": 4321,
+   "share": 0.469,
+   "actual_at_risk": 0.227
+  },
+  "Medium": {
+   "students": 2248,
+   "share": 0.244,
+   "actual_at_risk": 0.454
+  },
+  "High": {
+   "students": 2650,
+   "share": 0.287,
+   "actual_at_risk": 0.665
+  }
+ },
+ "per_module_auc": {
+  "AAA": 0.691,
+  "BBB": 0.604,
+  "CCC": 0.806,
+  "DDD": 0.786,
+  "EEE": 0.767,
+  "FFF": 0.792,
+  "GGG": 0.661
+ },
+ "by_outcome_mean_score": {
+  "Distinction": 0.264,
+  "Fail": 0.57,
+  "Pass": 0.386,
+  "Withdrawn": 0.575
+ },
+ "fairness": {
+  "gender": {
+   "F": {
+    "students": 3876,
+    "flagged_high": 0.312,
+    "actual_at_risk": 0.385,
+    "precision_when_flagged": 0.555
+   },
+   "M": {
+    "students": 5343,
+    "flagged_high": 0.27,
+    "actual_at_risk": 0.425,
+    "precision_when_flagged": 0.757
+   }
+  },
+  "disability": {
+   "N": {
+    "students": 8362,
+    "flagged_high": 0.281,
+    "actual_at_risk": 0.396,
+    "precision_when_flagged": 0.652
+   },
+   "Y": {
+    "students": 857,
+    "flagged_high": 0.355,
+    "actual_at_risk": 0.529,
+    "precision_when_flagged": 0.763
+   }
+  },
+  "imd_band": {
+   "0-10%": {
+    "students": 820,
+    "flagged_high": 0.321,
+    "actual_at_risk": 0.493,
+    "precision_when_flagged": 0.73
+   },
+   "10-20": {
+    "students": 912,
+    "flagged_high": 0.328,
+    "actual_at_risk": 0.476,
+    "precision_when_flagged": 0.746
+   },
+   "20-30%": {
+    "students": 974,
+    "flagged_high": 0.303,
+    "actual_at_risk": 0.46,
+    "precision_when_flagged": 0.729
+   },
+   "30-40%": {
+    "students": 982,
+    "flagged_high": 0.304,
+    "actual_at_risk": 0.416,
+    "precision_when_flagged": 0.659
+   },
+   "40-50%": {
+    "students": 925,
+    "flagged_high": 0.293,
+    "actual_at_risk": 0.41,
+    "precision_when_flagged": 0.642
+   },
+   "50-60%": {
+    "students": 922,
+    "flagged_high": 0.299,
+    "actual_at_risk": 0.405,
+    "precision_when_flagged": 0.63
+   },
+   "60-70%": {
+    "students": 887,
+    "flagged_high": 0.272,
+    "actual_at_risk": 0.377,
+    "precision_when_flagged": 0.618
+   },
+   "70-80%": {
+    "students": 873,
+    "flagged_high": 0.282,
+    "actual_at_risk": 0.389,
+    "precision_when_flagged": 0.667
+   },
+   "80-90%": {
+    "students": 811,
+    "flagged_high": 0.273,
+    "actual_at_risk": 0.355,
+    "precision_when_flagged": 0.593
+   },
+   "90-100%": {
+    "students": 747,
+    "flagged_high": 0.237,
+    "actual_at_risk": 0.332,
+    "precision_when_flagged": 0.599
+   }
+  },
+  "age_band": {
+   "0-35": {
+    "students": 6314,
+    "flagged_high": 0.304,
+    "actual_at_risk": 0.422,
+    "precision_when_flagged": 0.68
+   },
+   "35-55": {
+    "students": 2818,
+    "flagged_high": 0.256,
+    "actual_at_risk": 0.378,
+    "precision_when_flagged": 0.625
+   },
+   "55<=": {
+    "students": 87,
+    "flagged_high": 0.115,
+    "actual_at_risk": 0.356,
+    "precision_when_flagged": 0.7
+   }
+  },
+  "deprivation_groups": {
+   "most_deprived_20": {
+    "students": 1732,
+    "flagged_high": 0.324,
+    "actual_at_risk": 0.484
+   },
+   "least_deprived_20": {
+    "students": 1558,
+    "flagged_high": 0.255,
+    "actual_at_risk": 0.344
+   }
+  }
+ },
+ "rolling": {
+  "2013J": {
+   "students": 7687,
+   "auc": 0.762,
+   "flagged_share": 0.277,
+   "rule_precision": 0.627,
+   "model_precision_same_share": 0.729,
+   "rule_catch": 0.416,
+   "model_catch_same_share": 0.484
+  },
+  "2014B": {
+   "students": 6516,
+   "auc": 0.774,
+   "flagged_share": 0.291,
+   "rule_precision": 0.707,
+   "model_precision_same_share": 0.806,
+   "rule_catch": 0.424,
+   "model_catch_same_share": 0.484
+  },
+  "2014J": {
+   "students": 9219,
+   "auc": 0.721,
+   "flagged_share": 0.252,
+   "rule_precision": 0.635,
+   "model_precision_same_share": 0.669,
+   "rule_catch": 0.392,
+   "model_catch_same_share": 0.412
+  }
+ },
+ "standardised_weights": {
+  "active_days": -0.395,
+  "days_since_active": 0.243,
+  "log_prestart": -0.117,
+  "assess_missed": 0.559,
+  "assess_score": -0.652,
+  "prior_quals": -0.301,
+  "prev_attempts": 0.078,
+  "credits": 0.086,
+  "module_BBB": 0.14,
+  "module_CCC": 0.251,
+  "module_DDD": 0.442,
+  "module_EEE": 0.225,
+  "module_FFF": 0.589,
+  "module_GGG": 0.011
+ }
+}
