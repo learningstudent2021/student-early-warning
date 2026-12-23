@@ -4,7 +4,7 @@ Which students are likely to fail or withdraw, using only what a tutor can see b
 
 Built on the **Open University Learning Analytics Dataset (OULAD)**: real, anonymised records for 32,593 module enrolments across 7 modules and 4 course runs (2013–2014), including 10.6 million records of online learning activity.
 
-**Live checker:** [student-early-warning-app.html](https://learningstudent2021.github.io/MY-PORTFOLIO-26/student-early-warning-app.html) · **Case study:** [student-early-warning.html](https://learningstudent2021.github.io/MY-PORTFOLIO-26/student-early-warning.html)
+**Live checker:** [student-early-warning-app.html](https://learningstudent2021.github.io/student-early-warning-app.html) · **Case study:** [student-early-warning.html](https://learningstudent2021.github.io/cv/student-early-warning.html)
 
 ![Early-warning checker](p3_app_screenshot.png)
 
